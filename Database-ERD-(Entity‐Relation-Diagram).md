@@ -1,3 +1,3 @@
 Figma Diagram for how the SQL Database tables are structured.
 
-<img width="870" height="826" alt="erd" src="https://github.com/user-attachments/assets/e6274867-733b-409e-bb45-3eef7a2459e1" />
+<img width="864" height="809" alt="erd" src="https://github.com/user-attachments/assets/066ceba0-1cf1-4513-b852-a7383945db61" />
